@@ -15,7 +15,7 @@ AI/ML engineer at Zelar who came up through data engineering. I build LLM and ag
 | [Smart Curb Parking](https://github.com/likhithsatya/Smart-Curb-Parking-System) | Flags vehicles that stop too long in a no-parking zone | Recall in simulation rose from 0.907 to 1.000 with a new tracker |
 | [IntelliFace](https://github.com/likhithsatya/intelliface-ai-attendance) | Attendance by face recognition, with encrypted face data | 179 of 179 lookups right on the AT&T faces, 1.5% of strangers accepted |
 
-Every project has automated tests, continuous integration, a Dockerfile, an evaluation you can run, and a list of its limits.
+Every project has automated tests, continuous integration, an evaluation or data checks you can run, and an honest list of its limits.
 
 ## Tools
 
